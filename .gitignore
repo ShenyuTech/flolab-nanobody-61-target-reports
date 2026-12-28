@@ -1,0 +1,10 @@
+# Strict PDF-only repository policy: NEVER commit PowerPoint or scratch files
+*.pptx
+*.ppt
+*.potx
+*.ppsx
+*.tmp
+*.log
+__pycache__/
+.DS_Store
+Thumbs.db
